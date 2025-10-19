@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Para meu amor 💖</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- === LOGIN (AUTH) === -->
+  <div id="login-overlay" class="overlay">
+    <div class="login-box">
+      <h2>Entre para ver o presente 🎁</h2>
+      <input id="password-input" type="password" placeholder="Senha" autocomplete="off" />
+      <div class="login-actions">
+        <button id="login-btn">Entrar</button>
+        <label class="remember-label">
+          <input id="remember-checkbox" type="checkbox" /> Lembrar
+        </label>
+      </div>
+      <p id="login-feedback" class="feedback"></p>
+    </div>
+  </div>
+
+  <!-- === INTRO === -->
+  <div id="intro" style="display: none;">
+    <h1 id="name">SOL ☀️</h1>
+    <div id="hearts-container"></div>
+  </div>
+
+  <!-- === MENSAGEM DE BOAS-VINDAS === -->
+  <div id="welcome-message" style="display:none;">
+    <h1 class="welcome">Bem-vinda, Sol ☀️</h1>
+  </div>
+
+  <!-- === CONTEÚDO PRINCIPAL === -->
+  <div id="main-content" style="display: none;">
+    <audio id="music" autoplay loop>
+      <source src="musica.mp3" type="audio/mpeg" />
+      Seu navegador não suporta áudio.
+    </audio>
+
+    <h2 style="text-align: center;">Estamos juntos há:</h2>
+    <div class="flip-clock" id="contador">
+      <div class="time-box"><span id="days">00</span><small>DIAS</small></div>
+      <div class="time-box"><span id="hours">00</span><small>HORAS</small></div>
+      <div class="time-box"><span id="minutes">00</span><small>MINUTOS</small></div>
+      <div class="time-box"><span id="seconds">00</span><small>SEGUNDOS</small></div>
+    </div>
+
+    <div class="photo-gallery">
+      <img src="assets/foto1.jpg" alt="Foto 1" />
+      <img src="assets/foto2.jpg" alt="Foto 2" />
+      <img src="assets/foto3.jpg" alt="Foto 3" />
+    </div>
+
+    <div class="message">
+      <p>Nosso dia perfeito 💕</p>
+      <p>
+        <strong>
+         Oii meu amor, bom dia, dormiu bem? Espero que sim.
+O que falar sobre você, ein? Acho que não existem palavras suficientes para descrever o quão incrível você é na minha vida. Eu sou muito grato por você ter aparecido naquela noite e ter permanecido.
+Temos vivido momentos tão lindos, e cada um deles me faz ter ainda mais certeza de que é ao seu lado que quero continuar construindo minha história.
+Hoje é o seu dia, o dia de comemorar a mulher maravilhosa que você é, linda por dentro e por fora, com esse coração enorme, esse sorriso que ilumina tudo e essa força que me inspira todos os dias.
+Você transforma o simples em especial, o comum em inesquecível. Estar com você é como viver um sonho bom do qual eu nunca quero acordar.
+Obrigado por ser minha parceira, minha paz, meu amor e meu lar.
+Te desejo um aniversário cheio de alegria, amor, risadas e tudo aquilo que você merece e pode ter certeza de que farei o possível para te ver sorrir ainda mais hoje, obrigado por existir e vamos aproveitar grudin. 💖<br /><br />
+          Te amo, minha Sol! ☀️ — DG 💞
+        </strong>
+      </p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
